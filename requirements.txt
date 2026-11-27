@@ -1,0 +1,4 @@
+requests>=2.31.0
+playwright>=1.46.0
+selenium>=4.20.0
+colorama>=0.4.6

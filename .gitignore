@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+scraped_competitors/
+.DS_Store
